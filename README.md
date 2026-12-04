@@ -12,6 +12,7 @@ My daily solved problem on leetcode
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0078-subsets) |
 | [0231-power-of-two](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0231-power-of-two) |
 ## Recursion
 |  |
@@ -24,6 +25,7 @@ My daily solved problem on leetcode
 |  |
 | ------- |
 | [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
+| [0078-subsets](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0119-pascals-triangle-ii) |
 | [0217-contains-duplicate](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0217-contains-duplicate) |
 | [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
@@ -63,4 +65,5 @@ My daily solved problem on leetcode
 | ------- |
 | [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0077-combinations) |
+| [0078-subsets](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
