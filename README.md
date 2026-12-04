@@ -24,6 +24,7 @@ My daily solved problem on leetcode
 ## Array
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0078-subsets) |
 | [0119-pascals-triangle-ii](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0119-pascals-triangle-ii) |
@@ -63,6 +64,7 @@ My daily solved problem on leetcode
 ## Backtracking
 |  |
 | ------- |
+| [0039-combination-sum](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0078-subsets) |
