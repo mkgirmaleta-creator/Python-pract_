@@ -8,6 +8,7 @@ My daily solved problem on leetcode
 | [0231-power-of-two](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
+| [1922-count-good-numbers](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/1922-count-good-numbers) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -18,6 +19,7 @@ My daily solved problem on leetcode
 | [0231-power-of-two](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0326-power-of-three) |
 | [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
+| [1922-count-good-numbers](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/1922-count-good-numbers) |
 ## Array
 |  |
 | ------- |
