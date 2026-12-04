@@ -23,6 +23,7 @@ My daily solved problem on leetcode
 ## Array
 |  |
 | ------- |
+| [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
 | [0119-pascals-triangle-ii](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0119-pascals-triangle-ii) |
 | [0217-contains-duplicate](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0217-contains-duplicate) |
 | [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
@@ -60,5 +61,6 @@ My daily solved problem on leetcode
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0077-combinations) |
 <!---LeetCode Topics End-->
