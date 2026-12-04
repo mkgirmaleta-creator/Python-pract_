@@ -7,6 +7,7 @@ My daily solved problem on leetcode
 | ------- |
 | [0231-power-of-two](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0326-power-of-three) |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -16,11 +17,13 @@ My daily solved problem on leetcode
 | ------- |
 | [0231-power-of-two](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0326-power-of-three) |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
 ## Array
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0119-pascals-triangle-ii) |
 | [0217-contains-duplicate](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0217-contains-duplicate) |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,8 +38,21 @@ My daily solved problem on leetcode
 |  |
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0119-pascals-triangle-ii) |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
 ## String
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0242-valid-anagram) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
+## Game Theory
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/mkgirmaleta-creator/Python-pract_/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
